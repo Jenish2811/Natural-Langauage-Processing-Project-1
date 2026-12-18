@@ -2,8 +2,6 @@
 
 An end-to-end NLP project that classifies US airline tweets as **negative**, **neutral** or **positive**. It compares a rule-based heuristic, VADER and several classical machine-learning pipelines, then deploys the best model as an interactive **Streamlit** web app.
 
-> **Live app:** `<paste your Streamlit URL here>`
-
 *Practical PR 1 — Red & White Skill Education.*
 
 ---
