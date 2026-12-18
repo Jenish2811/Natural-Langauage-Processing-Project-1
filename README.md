@@ -30,8 +30,6 @@ An end-to-end NLP project that classifies US airline tweets as **negative**, **n
 
 The data is strongly imbalanced toward negative tweets, so models use `class_weight='balanced'` and are ranked by **macro-F1** rather than accuracy alone.
 
-![Class distribution, sentiment by airline and tweet length](screenshots/eda.jpg)
-
 ## Methodology
 
 ### 1. Text cleaning
